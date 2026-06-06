@@ -1,0 +1,21 @@
+{
+  "manifest_id": "toy_assay_contrast_v1",
+  "mode": "blind",
+  "question": "Analyze this toy assay contrast packet. Identify the strongest supported interpretation, one alternative explanation, one overreach to avoid, and one next experiment.",
+  "rubric_version": "domain_reasoning_v1",
+  "model": "your-model-id",
+  "endpoint": "http://127.0.0.1:8080/v1",
+  "temperature": 0.2,
+  "max_tokens": 1400,
+  "timeout_seconds": 120,
+  "context_budget_chars": 20000,
+  "output_dir": "runs/bounded_outputs",
+  "sources": [
+    {
+      "path": "../corpus/toy_assay_contrast_packet_v1.md",
+      "role": "toy_blind_contrast_packet",
+      "description": "Simplified toy contrast packet for blind research-style model reasoning."
+    }
+  ]
+}
+
